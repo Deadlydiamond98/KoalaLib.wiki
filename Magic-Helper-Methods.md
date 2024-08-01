@@ -1,3 +1,7 @@
+![](https://i.ibb.co/3BXMrMh/2024-08-01-17-37-06.png)
+
+***
+
 # Methods
 
 ### `addMana(int amount)`
