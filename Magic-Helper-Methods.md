@@ -51,6 +51,18 @@ tickPause determines how many ticks need to pass before increasing the entity's 
 ### `hasManaRegen()`
 Returns true if the entity is passively regenerating Mana
 ***
+### `setMana(int value)`
+Sets the current Mana to any value; it's recommended to use add or remove mana for that however
+***
+### `getMana()`
+Returns current Mana level
+***
+### `setMaxMana(int value)`
+Sets the current Max Mana to any value; it's recommended to use increase or decrease max Mana however
+***
+### `getMaxMana()`
+Returns current Max Mana level
+***
 
 # Other
 While the methods `getWhenNeededRenderTime()` and `setWhenNeededRenderTime()` exist, they should be left alone as they are used for Client-Side rendering of the Magic Bar if the Magic Bar is set to only be on screen When Needed.
