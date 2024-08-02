@@ -1,4 +1,4 @@
-Note, right now this is using cursemaven, once Modrinth is approved I'm going to switch to that (but it shouldn't effect functionality)
+Important: You also need to add MidnightLib!
 
 # 1.20.1
 
