@@ -2,6 +2,9 @@
 
 ![](https://i.ibb.co/3BXMrMh/2024-08-01-17-37-06.png)
 
+To see how to add the project as a dependency, Check Here:
+[Add as Dependancy](https://github.com/Deadlydiamond98/MagicBarLib/wiki/Adding-to-Gradle)
+
 For a list of all the Helper Methods (Modifying Magic and Max Magic) on LivingEntities, Check Here:
 [Magic Helper Methods](https://github.com/Deadlydiamond98/MagicBarLib/wiki/Magic-Helper-Methods)
 
