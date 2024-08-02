@@ -1,3 +1,5 @@
+Note, right now this is using cursemaven, once Modrinth is approved I'm going to switch to that (but it shouldn't effect functionality
+
 # 1.20.1
 
 To add the library to your Project in 1.20.1 add the following
