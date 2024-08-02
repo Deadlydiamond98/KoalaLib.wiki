@@ -1,6 +1,3 @@
-# Basic Item Classes
-
-***
 There are currently 3 items in here that can be used as a base for new items: `MagicItem` and `TransformationItem`.
 ***
 
