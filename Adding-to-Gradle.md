@@ -1,6 +1,6 @@
 # 1.20.1
 
-To add the library to your Project in 1.20.1 add the following
+To add the library to your Project in 1.20.1 add the following (Note: this doesn't work quite yet, as the mod is still waiting for Modrinth approval, I'll remove this once it's approved and allows for this to work)
 
 build.gradle
 ```
