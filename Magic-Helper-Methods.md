@@ -1,4 +1,13 @@
+# How to Use
+All entities start off with a Magic Level of 0 and a Max Magic of 100 by default. They are added to LivingEntities, so you just call it like any other LivingEntity method
 
+Here's a small example on how you'd call these methods:
+```
+public void exampleManaMethod(LivingEntity user) {
+    if (user.canAddMana(10)) {
+        user.addMana(10)
+    }
+```
 # Methods
 
 ### `addMana(int amount)`
@@ -42,18 +51,6 @@ tickPause determines how many ticks need to pass before increasing the entity's 
 ### `hasManaRegen()`
 Returns true if the entity is passively regenerating Mana
 ***
-
-
-# How to Use
-All entities start off with a Magic Level of 0 and a Max Magic of 100 by default. They are added to LivingEntities, so you just call it like any other LivingEntity method
-
-Here's a small example on how you'd call these methods:
-```
-public void exampleManaMethod(LivingEntity user) {
-    if (user.canAddMana(10)) {
-        user.addMana(10)
-    }
-```
 
 # Other
 While the methods `getWhenNeededRenderTime()` and `setWhenNeededRenderTime()` exist, they should be left alone as they are used for Client-Side rendering of the Magic Bar if the Magic Bar is set to only be on screen When Needed.
