@@ -21,7 +21,7 @@ gradle.properties
 magic_bar_lib_version=1.0.0
 ```
 
-fabric.mod.json
+fabric.mod.json (Only if you want the mod to scream at you for not having Magic Bar Lib installed)
 ```
 {
     "depends": {
