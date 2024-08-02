@@ -18,7 +18,7 @@ dependencies {
 
 gradle.properties
 ```
-magic_bar_lib_version=1.0.0
+magic_bar_lib_version= (will put here once Modrinth Approved)
 ```
 
 fabric.mod.json (Only if you want your mod to require Magic Bar Lib to boot)
