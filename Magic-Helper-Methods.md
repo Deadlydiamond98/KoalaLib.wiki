@@ -52,13 +52,13 @@ tickPause determines how many ticks need to pass before increasing the entity's 
 Returns true if the entity is passively regenerating Mana
 ***
 ### `setMana(int value)`
-Sets the current Mana to any value; it's recommended to use add or remove mana for that however
+Sets the current Mana to any value; it's recommended to use add or remove mana to modify mana however
 ***
 ### `getMana()`
 Returns current Mana level
 ***
 ### `setMaxMana(int value)`
-Sets the current Max Mana to any value; it's recommended to use increase or decrease max Mana however
+Sets the current Max Mana to any value; it's recommended to use increase or decrease max Mana to modify max mana however
 ***
 ### `getMaxMana()`
 Returns current Max Mana level
