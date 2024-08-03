@@ -44,7 +44,7 @@ The constructor takes in the Following Variables
 * consumed: If the item is removed from the player after use
 * cooldown: How long of a cool down the item has after use (with 0 or below giving no cooldown)
 * hasDefault: if this is true, it will convert any entities that aren't given a transformation into defaultEntity
-* defaultEntity: Living entity that is made by default and hasDefault is true
+* defaultEntity: EntityType to transform into
 
 getManaCost is present here and works the same as it did before, but there are also three classes: `initializeBlockConversions`, `initializeEntityConversions`, and `initializeItemConversions`. These 3 methods utilize the variables `blockConversionMap`, `entityConversionMap`, and `itemConversionMap` respectivly.
 
