@@ -19,7 +19,7 @@ dependencies {
 
 gradle.properties
 ```
-magic_bar_lib_version=5588452
+magic_bar_lib_version=5591358
 ```
 
 fabric.mod.json
