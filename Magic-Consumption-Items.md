@@ -12,11 +12,15 @@ Do Mana Action is called when the item is used, and will consume mana. If the ma
 Here's an example that consumes mana to give you diamonds:
 ```
 @Override
-protected void doManaAction(PlayerEntity user) {
+protected void doManaAction(PlayerEntity user, World world) {
     super.doManaAction(user);
     user.giveItemStack(Items.DIAMOND.getDefaultStack());     
 }
 ```
+
+#### `doNoManaEvent(PlayerEntity user, World world)`
+
+This method is called if Mana isn't able to be consumed by the item
 
 #### `getManaCost()`
 
@@ -39,6 +43,8 @@ The constructor takes in the Following Variables
 * manaCost: The amount of Mana consumed when transforming something
 * consumed: If the item is removed from the player after use
 * cooldown: How long of a cool down the item has after use (with 0 or below giving no cooldown)
+* hasDefault: if this is true, it will convert any entities that aren't given a transformation into defaultEntity
+* defaultEntity: Living entity that is made by default and hasDefault is true
 
 getManaCost is present here and works the same as it did before, but there are also three classes: `initializeBlockConversions`, `initializeEntityConversions`, and `initializeItemConversions`. These 3 methods utilize the variables `blockConversionMap`, `entityConversionMap`, and `itemConversionMap` respectivly.
 
