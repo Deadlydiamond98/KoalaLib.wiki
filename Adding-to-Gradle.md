@@ -25,7 +25,7 @@ magic_bar_lib_version=5591521
 fabric.mod.json
 ```
 "depends": {
-    "midnightlib": ">=1.0.1"
+    "magiclib": ">=1.0.1"
 }
 ```
 # 1.21
@@ -53,6 +53,6 @@ magic_bar_lib_version=5591525
 fabric.mod.json
 ```
 "depends": {
-    "midnightlib": ">=1.0.1"
+    "magiclib": ">=1.0.1"
 }
 ```
