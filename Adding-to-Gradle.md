@@ -19,13 +19,13 @@ dependencies {
 
 gradle.properties
 ```
-magic_bar_lib_version=5591521
+magic_bar_lib_version=5603030
 ```
 
 fabric.mod.json
 ```
 "depends": {
-    "magiclib": ">=1.0.1"
+    "magiclib": ">=1.0.2"
 }
 ```
 # 1.21
@@ -47,12 +47,12 @@ dependencies {
 
 gradle.properties
 ```
-magic_bar_lib_version=5591525
+magic_bar_lib_version=5603037
 ```
 
 fabric.mod.json
 ```
 "depends": {
-    "magiclib": ">=1.0.1"
+    "magiclib": ">=1.0.2"
 }
 ```
