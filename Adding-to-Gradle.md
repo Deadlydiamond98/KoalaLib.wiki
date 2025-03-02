@@ -30,7 +30,7 @@ fabric.mod.json
 ```
 # 1.21
 
-To add the library to your Project in 1.21 add the following
+To add the library to your Project in 1.21 add the following (Do note, updates for the 1.21 branch have been temporarily stopped until the next Legend of Steve update, so 1.21 is outdated)
 
 build.gradle
 ```
