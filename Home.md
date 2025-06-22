@@ -1,3 +1,5 @@
+# Please excuse the mess, some rewritting of this wiki is W.I.P
+<br><br><br><br><br><br><br>
 # Welcome to the Magic Bar Lib wiki!
 
 ![](https://i.ibb.co/3BXMrMh/2024-08-01-17-37-06.png)
