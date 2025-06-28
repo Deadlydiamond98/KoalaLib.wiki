@@ -1,4 +1,4 @@
-# Please excuse the mess, some rewritting of this wiki is W.I.P
+# This is the old version of the wiki!! The new Wiki can be found [**here**](https://modded.wiki/w/Mod:Koala_Lib)
 <br><br><br><br><br><br><br>
 # Welcome to the Magic Bar Lib wiki!
 
